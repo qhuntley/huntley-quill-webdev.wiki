@@ -2,6 +2,6 @@ My name is Quill Huntley and I am a third-year undergraduate student at Northeas
 
 [Heroku](https://huntley-quill-webdev.herokuapp.com/)
 
-[My project](https://github.com/qhuntley/huntley-quill-webdev/)
+[My project](http://localhost:3000/project/index.html)
 
-[My assignment](https://github.com/qhuntley/huntley-quill-webdev/tree/master/public/assignment)
+[My assignment](http://localhost:3000/assignment/index.html)
