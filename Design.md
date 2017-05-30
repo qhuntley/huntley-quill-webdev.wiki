@@ -1,1 +1,1 @@
-UML design for project
+UML design for my project:
