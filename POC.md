@@ -1,5 +1,6 @@
 For your project create experiments that test the API of your choice
 *Start creating the data models and services to interact with your API. Create client (and/or server) side services that can
+
 *Query for a list of domain objects based on a search criteria
 *Query for a particular domain object instance based on some primary key/unique identifier
 *Start creating client (and/or server) side experiments that exercise your API. Create at least the following two experiments
