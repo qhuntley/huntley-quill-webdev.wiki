@@ -1,4 +1,4 @@
-Chosen API: Flickr API
+Chosen API: Flickr api
 
 Social networking has become a major component of today’s society, but it is still difficult for creative innovators, like photographers and film-makers, to find like-minded people to collaborate on a project with. Online networking sites like LinkedIn have allowed people to connect in a professional setting, but there is no network geared entirely for hobbyists. Moreover, while creators can reach out to their immediate network for collaborative projects, it is difficult to share concepts and ideas privately. It is equally difficult for people looking to collaborate on said project to see if it is something that they are interested in working on.
 
