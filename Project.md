@@ -73,9 +73,11 @@ The application will have at least three user objects: Admin, Reviewers, and Cel
 2.	Find “reviews” and “posts” about a particular movie 
 
 ## Domain to domain relationships:
-1.	A Movie has 0-many Reviews
-2.	A Movie has 0-many Posts
-3.	A Reviewer has 0-many Reviews
-4.	A Celebrity has 0-many Posts, Reviews
+1.	A Movie has 0-many Reviews 
+2.	A Movie has 0-many Posts 
+3.	A Reviewer has 0-many Reviews 
+4.	A Celebrity has 0-many Posts, Reviews 
 5.	An Admin has 0-many Posts, Reviews
 6.	A Reviewer, Admin, Celebrity have 0-many Followers, Following 
+7.      A Reviewer, Celebrity, Admin reviews many movies and a movie is reviewed by many Reviewers, Celebrities, Admins
+8.      A Celebrity, Admin posts about many movies and a movie is posted about by many Celebrities, Admins
