@@ -1,65 +1,82 @@
-Chosen API: Flickr api
+With so many movies being released everyday, it has become increasingly difficult to find a movie you like. The whole process can be somewhat overwhelming. Have you ever spent more time looking for a movie to watch rather than actually watching one? People tend to watch a handful of trailers blindly, hoping to find a movie they will like, but this is not always a successful endeavor. Sometimes the constant promotion of a movie  by corporate businesses can hinder one’s ability to tell if they actually would like a movie or not.  
 
-Social networking has become a major component of today’s society, but it is still difficult for creative innovators, like photographers and film-makers, to find like-minded people to collaborate on a project with. Online networking sites like LinkedIn have allowed people to connect in a professional setting, but there is no network geared entirely for hobbyists. Moreover, while creators can reach out to their immediate network for collaborative projects, it is difficult to share concepts and ideas privately. It is equally difficult for people looking to collaborate on said project to see if it is something that they are interested in working on.
+My partner and I propose a solution to this problem by providing a web application to which helps users narrow down their choices, and make the process more efficient. One effective way to make it easier would be to support communication between users, where users are given the ability to review movies and other users are able see these reviews and potentially write their own. Users with similar tastes could follow each other in order to further speed up the process. Sometimes, the continuous promotion material of a movie by corporate businesses can hinder one’s ability to tell if they actually would like a movie or not. It is far more reliable to trust the review of people who share similar tastes. We also thought it would be exciting to provide a space for actors to post about their upcoming, current, and previous movies. This would provide a more intimate relationship between fans (normal users) and celebrity users. Reviewers would have the ability to follow both other reviewers and celebrities, and vice versa. 
 
-I propose a solution to this issue by providing a space for artists to publish their initial ideas for a project. Users will be given access to active projects, and will be able to filter by category. The website will facilitate communication between budding creators, and allow users to pick and choose projects by performing a swiping motion. Artists who receive requests from potential collaborators will be able to allow or deny their participation in a particular project. This space will allow a a project to go from a collection of ideas to reality. 
+API
 
-Three potential domain objects include:
-1.	Projects – a list of active projects with requirements
-2.	Profiles – a list of artist and collaborator profiles
-3.	Categories – a mechanism to filter results
+For our project we will be using The Movie Database (TMDb) found in programmable web TMDb. The TMDb API has great documentation here.
 
-Three potential users for my domain include:
-1.	Artists – users who want to publish an idea for a project, in the hope of finding potential collaborators
-2.	Potential collaborators – users who are looking to collaborate on an existing project idea
-3.	Employers – users who are researching potential candidates and want to see the projects they are currently working on
+Domain Objects
 
-Three goals “Artists” could accomplish using my website:
-1.	Find collaborators for their project idea
-2.	Develop their project idea by communicating with potential collaborators and updating their project progress
-3.	Complete projects and advertise them for potential jobs, etc.
+Our web application will have at least three domain objects: Movies, Reviews, Posts. All users will be able to query the API for movies. Reviewers will be able to review movies, but not post about them. The posting functionality will be given to Celebrities (or Actors), who will post about the movies they have been in. Celebrities can also review movies if they wish to.
 
-Three goals “Potential collaborators” could accomplish using my website:
-1.	Find existing projects that interest them quickly and easily
-2.	Effectively “apply” to be apart of an existing project
-3.	Complete projects and advertise them for potential jobs, etc.
+Domain Users
 
-Three goals “Potential employers” could accomplish using my website:
-1.	Review the previous work of potential candidates
-2.	Review the current work of potential candidates 
-3.	Researching artist to recruit for interviews, employment, etc.
+The application will have at least three user objects: Admin, Reviewers, and Celebrities. We will also account for Anonymous Users who are not logged in/registered users of the web application.
 
-Possible relations an “Artist” could have include:
-1.	Communicating will “Potential collaborators” about a particular project
-2.	Receiving messages from “Potential employers” about a professional opportunity
+(At least) Three goals “Reviewers” could accomplish using our website:
+1.	Search movies in the database and navigate to the details page
+2.	Follow other Reviewers or Celebrities
+3.	Write, edit, delete reviews about movies, given the movie a rating out of 5
+4.	View other posts and reviews 
 
-Possible relations a “Potential collaborator” could have include:
-1.	Reviewing and choosing the ideas of “Artists” that he/she would like to collaborate on
-2.	Receiving messages from “Potential employers” about a professional opportunity
+(At least) Three goals “Celebrities” could accomplish using our website:
+1.	Search movies in the database and navigate to the details page
+2.	Follow other Celebrities or Reviewers
+3.	Write, edit, delete posts about their upcoming movies, either a text, photo or video.
+4.	View other posts and reviews 
 
-Possible relations a “Potential employer” could have include:
-1.	Reaching out to “Potential collaborators” about job opportunities 
-2.	Reaching out to “Artists” about job opportunities
-3.	Reviewing the work of “Artists” and/or “Potential collaborators”
+(At least) Three goals “Admin Users” could accomplish using our website:
+1.	Perform the CRUD operations on users, posts, and reviews.
+2.	Search movies in the database and navigate to the details page
+3.	Write, edit, delete posts OR reviews, as well as look at other users’ reviews and posts
 
-Possible relations an “Artist” could have with domain objects include:
-1.	Create a “project” idea
-2.	Review collaborator/other artist “profiles” and “skills”
+(At least) Three goals “Anonymous Users” could accomplish using our website:
+1.	Search movies in the database and navigate to the details page
+2.	SEE (not write) reviews and posts from logged in users
+3.	Get an idea of whether or not they want to register as a user
 
-Possible relations a “Potential collaborator” could have with domain objects include:
-1.	“Apply” to collaborate on an active project, and filter results by “categories”
-2.	Review “requirements” for active projects
+(At least) Two possible relations a “Reviewer” could have include:
+1.	Follow another “Reviewer” or “Celebrity”
+2.	View a “Celebrity” post about a particular movie,  and navigate to their public profile
 
-Possible relations a “Potential employer” could have with domain objects include:
-1.	Review collaborator/other artist “profiles” “skills” for hire
-2.	Filter results by “categories”
+(At least) Two possible relations a “Celebrity” could have include:
+1.	Follow another “Reviewer” or “Celebrity”
+2.	View a “Reviewer” review about a movie they were perhaps in, and navigate to their public profile
+
+(At least) Two possible relations an “Admin User” could have include:
+1.	Create, delete, update “Reviewer”
+2.	Create, delete, update “Celebrity”
+3.	View a “Reviewer’s” review or a “Celebrity’s” and navigate to their public profile
+
+(At least) Two possible relations a “Anonymous User” could have include:
+1.	View a “Reviewer” review about a movie they were perhaps in, and navigate to their public profile
+2.	View a “Celebrity” review about a movie they were perhaps in, and navigate to their public profile
+
+(At least) Two possible relations a “Reviewer” could have with domain objects include:
+1.	Create, update, and delete a “review” and publish it to a particular movie details page and their profile page
+2.	Searches “movies” to find movies to review, look at another Reviewer’s “reviews”, or to see Celebrity “posts” about movies
+
+(At least) Two possible relations a “Celebrity” could have with domain objects include:
+1.	Create, update, and delete a “post” and publish it to a particular movie details page and their profile page
+2.	Create, update, and delete a “review” and publish it to a particular movie details page and their profile page
+3.	Searches “movies” to find movies to review, look at Reviewer’s “reviews”, or to see other Celebrity “posts” about movies
+
+(At least) Two possible relations an “Admin User” could have with domain objects include:
+1.	Create, update, and delete a “post” and publish it to a particular movie details page and their profile page
+2.	Create, update, and delete a “review” and publish it to a particular movie details page and their profile page
+3.	Searches “movies” to find movies to review, look at Reviewer’s “reviews”, or to see other Celebrity “posts” about movies
+4.	Create, update, and delete the “posts” and “reviews” of “Reviewers”and “Celebrities”
+
+
+(At least) Two possible relations a “Anonymous User” could have with domain objects include:
+1.	Searches “movies” in database 
+2.	Find “reviews” and “posts” about a particular movie 
 
 Domain to domain relationships:
-1.	A Category has many Projects
-2.	A Project has many Requirements 
-3.	A Profile has many Skills
-4.	A Project has many Collaborators
-5.	A Profile has many Projects (ongoing and previous)
-6.	A Category has many Sub Categories 
-
-
+1.	A Movie has 0-many Reviews
+2.	A Movie has 0-many Posts
+3.	A Reviewer has 0-many Reviews
+4.	A Celebrity has 0-many Posts, Reviews
+5.	An Admin has 0-many Posts, Reviews
+6.	A Reviewer, Admin, Celebrity have 0-many Followers, Following 
