@@ -1,1 +1,1 @@
-![UML Diagram](https://github.com/qhuntley/huntley-quill-webdev/blob/master/UML.png)
+![UML Diagram](https://github.com/qhuntley/huntley-quill-webdev/blob/master/ProjectUML.png)
