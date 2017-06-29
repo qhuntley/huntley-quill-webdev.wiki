@@ -1,18 +1,16 @@
-# Introduction 
+## Introduction 
 With so many movies being released everyday, it has become increasingly difficult to find a movie you like. The whole process can be somewhat overwhelming. Have you ever spent more time looking for a movie to watch rather than actually watching one? People tend to watch a handful of trailers blindly, hoping to find a movie they will like, but this is not always a successful endeavor. Sometimes the constant promotion of a movie  by corporate businesses can hinder one’s ability to tell if they actually would like a movie or not.  
 
+## Purpose statement 
 My partner and I propose a solution to this problem by providing a web application to which helps users narrow down their choices, and make the process more efficient. One effective way to make it easier would be to support communication between users, where users are given the ability to review movies and other users are able see these reviews and potentially write their own. Users with similar tastes could follow each other in order to further speed up the process. Sometimes, the continuous promotion material of a movie by corporate businesses can hinder one’s ability to tell if they actually would like a movie or not. It is far more reliable to trust the review of people who share similar tastes. We also thought it would be exciting to provide a space for actors to post about their upcoming, current, and previous movies. This would provide a more intimate relationship between fans (normal users) and celebrity users. Reviewers would have the ability to follow both other reviewers and celebrities, and vice versa. 
 
-API
-
+## Chosen API
 For our project we will be using The Movie Database (TMDb) found in programmable web TMDb. The TMDb API has great documentation here.
 
-Domain Objects
-
+## Domain Objects
 Our web application will have at least three domain objects: Movies, Reviews, Posts. All users will be able to query the API for movies. Reviewers will be able to review movies, but not post about them. The posting functionality will be given to Celebrities (or Actors), who will post about the movies they have been in. Celebrities can also review movies if they wish to.
 
-Domain Users
-
+## Domain Users
 The application will have at least three user objects: Admin, Reviewers, and Celebrities. We will also account for Anonymous Users who are not logged in/registered users of the web application.
 
 (At least) Three goals “Reviewers” could accomplish using our website:
@@ -74,7 +72,7 @@ The application will have at least three user objects: Admin, Reviewers, and Cel
 1.	Searches “movies” in database 
 2.	Find “reviews” and “posts” about a particular movie 
 
-Domain to domain relationships:
+## Domain to domain relationships:
 1.	A Movie has 0-many Reviews
 2.	A Movie has 0-many Posts
 3.	A Reviewer has 0-many Reviews
